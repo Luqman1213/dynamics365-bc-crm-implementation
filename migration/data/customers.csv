@@ -1,0 +1,9 @@
+No;Name;Address;PostCode;City;CountryCode;BusPostingGroup;UID;CurrencyCode;PaymentTerms;CreditLimitLCY;Email
+K10001;Rhenus Medtech AG;Hochstrasse 12;4051;Basel;CH;INLAND;CHE-116.125.346 MWST;;30T;50000;einkauf@rhenus-medtech.example
+K10002;Birsfelder Bau GmbH;Hauptstrasse 5;4127;Birsfelden;CH;INLAND;CHE-205.146.379;;30T;20000;info@birsfelder-bau.example
+K10003;Schwarzwald Feinwerk GmbH;Industriestrasse 3;79539;Lörrach;DE;EU;;EUR;30T2%;15000;order@schwarzwald-feinwerk.example
+K10004;Jura Optik SA;Rue de la Gare 8;2800;Delémont;CH;INLAND;CHE-108.832.543;;30T;10000;contact@jura-optik.example
+K10005;Nordic Lab AB;Labgatan 2;41101;Göteborg;SE;INLAND;;EUR;30T;8000;purchase@nordiclab.example
+K10006;Atlas Instruments Inc.;100 Main Street;02139;Cambridge;US;AUSLAND;;USD;VORAUS;0;buyer@atlas-instruments.example
+K10002;Birsfelder Bau GmbH (Duplikat);Hauptstrasse 5;4127;Birsfelden;CH;INLAND;CHE-205.146.379;;30T;20000;info@birsfelder-bau.example
+K10007;Praxis am Rhein;Rheinweg 20;412;Riehen;CH;INLAND;;;10T;5000;praxis@riehen

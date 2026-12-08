@@ -1,0 +1,5 @@
+No;Name;Address;PostCode;City;CountryCode;BusPostingGroup;UID;CurrencyCode;PaymentTerms;Email;IBAN
+L20001;Basler Logistik AG;Hafenstrasse 1;4057;Basel;CH;INLAND;CHE-312.476.581 MWST;;30T;rechnung@basler-logistik.example;CH93 0076 2011 6238 5295 7
+L20002;Rhein Verpackungen GmbH;Am Hafen 7;79576;Weil am Rhein;DE;EU;;EUR;30T;billing@rhein-verpackungen.example;DE89 3704 0044 0532 0130 00
+L20003;Alpen Software AG;Bahnhofstrasse 40;8001;Zürich;CH;INLAND;CHE-409.123.734 MWST;;30T;finance@alpen-software.example;CH71 0900 0000 2501 2345 7
+L20004;Office Plus GmbH;Gewerbestrasse 9;4123;Allschwil;CH;INLAND;CHE-276.543.819;;60T;info@office-plus.example;

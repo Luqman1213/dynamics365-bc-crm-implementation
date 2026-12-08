@@ -1,0 +1,14 @@
+{
+  "id": "3b6f0c52-8f7e-4c1d-9a64-2e5d7a1b9c30",
+  "name": "Alpenwerk CRM Extensions",
+  "publisher": "Muhammad Luqman",
+  "version": "1.0.0.0",
+  "brief": "Customer segment, CRM account owner and opportunity reference for Business Central",
+  "description": "Adds CRM-related fields to customers and sales documents, copies delivery instructions to new sales documents and exposes the customer segment through an API page for Dynamics 365 Sales / Dataverse.",
+  "platform": "25.0.0.0",
+  "application": "25.0.0.0",
+  "runtime": "14.0",
+  "idRanges": [ { "from": 50100, "to": 50149 } ],
+  "features": [ "NoImplicitWith", "TranslationFile" ],
+  "target": "Cloud"
+}
